@@ -5,7 +5,7 @@ Orquestación con Docker Compose de una solución de dos microservicios que se c
 **Integrantes:** Camilo Ospina Hernández · Luis David Orozco Moreno
 **Docente:** Fray León Osorio Rivera · ITM · Noviembre de 2026
 
-Esta rama (`examen-final`) contiene solo la entrega del examen final y es independiente de `main`, donde están los seguimientos anteriores.
+Acá están los seguimientos anteriores.
 
 ## Contenido
 
